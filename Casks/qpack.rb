@@ -2,12 +2,12 @@ cask "qpack" do
   arch arm: "aarch64", intel: "x64"
 
   on_arm do
-    version "0.1.8"
-    sha256 "a4416be443239bc02ed690b8ab591ff74a82ec7a6aa6b8d72129331f9be7ddd2"
+    version "0.2.0"
+    sha256 "8336bbbd7c82f19921e6b056f1c4684a983b5d0703b9b22aae4716b20385373d"
   end
   on_intel do
-    version "0.1.8"
-    sha256 "ba0d8a10c13e6b3f633444ca3e517fcd09090a5678e7c55a8d962e27b4ff479c"
+    version "0.2.0"
+    sha256 "69852ff367b17dd5ad1933ab5e2b328cebfa7b503cef390cce161476f8050892"
   end
 
   url "https://qisw.top/qpack/releases/QPack_#{version}_#{arch}_homebrew.zip"

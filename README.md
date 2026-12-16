@@ -51,7 +51,8 @@ brew uninstall --zap --cask cloudshellconsole
 通过 Homebrew 安装 [QPack](https://qisw.top/qpack/)
 
 ```bash
+brew trust --cask qsw745/tap/qpack
 brew install --cask qsw745/tap/qpack
 ```
 
-需要 macOS 12 或更新版本。Apple Silicon 和 Intel Mac 均安装 0.1.8。两个安装包均已完成 Developer ID 签名和 Apple 公证。
+需要 macOS 12 或更新版本。Apple Silicon 和 Intel Mac 均安装 0.2.0。两个安装包均已完成 Developer ID 签名和 Apple 公证。
